@@ -4,6 +4,7 @@
  * Description: A plugin that logs all outgoing and incoming emails and displays them in an admin page.
  * Version: 1.5
  * Author: SpaceFoon
+ * License: MIT
  */
 
 // Hook into wp_mail to log emails
